@@ -24,7 +24,7 @@ const initApp = (): void => {
       : 1;
     const newItem = new ListItem(itemId.toString(), newEntryText);
     fullList.addItem(newItem);
-    template.clear();
+
     template.render(fullList);
   });
 
